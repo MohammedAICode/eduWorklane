@@ -1,0 +1,13 @@
+@reference '../../index.css';
+
+.wl-pagination {
+  @apply flex items-center justify-between px-5 py-3;
+}
+
+.wl-pagination__info {
+  @apply text-sm text-muted;
+}
+
+.wl-pagination__actions {
+  @apply flex gap-2;
+}

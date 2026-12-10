@@ -1,0 +1,17 @@
+@reference '../../index.css';
+
+.wl-table {
+  @apply overflow-hidden rounded-xl border border-border bg-surface;
+}
+
+.wl-table__grid {
+  @apply w-full border-collapse text-left;
+}
+
+.wl-table__head {
+  @apply border-b border-border bg-background px-5 py-3 text-xs font-medium tracking-wider text-muted;
+}
+
+.wl-table__empty {
+  @apply px-5 py-10 text-center text-sm text-muted;
+}

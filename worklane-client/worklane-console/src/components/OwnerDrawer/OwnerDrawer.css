@@ -1,0 +1,25 @@
+@reference '../../index.css';
+
+.wl-owner-form {
+  @apply flex flex-col gap-4;
+}
+
+.wl-owner-form__permissions {
+  @apply flex flex-col gap-2.5;
+}
+
+.wl-owner-form__legend {
+  @apply mb-1 text-sm font-medium;
+}
+
+.wl-owner-form__option {
+  @apply flex items-center gap-2.5 text-sm;
+}
+
+.wl-owner-form__option input {
+  @apply size-4 accent-primary;
+}
+
+.wl-owner-form__full {
+  @apply text-sm text-muted;
+}

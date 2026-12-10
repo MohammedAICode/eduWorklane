@@ -1,0 +1,23 @@
+enum PlatformRole {
+  SUPER
+  MEMBER
+}
+
+model PlatformUser {
+  id                 String       @id @default(uuid())
+  username           String       @unique
+  fullName           String       @default("")
+  passwordHash       String
+  role               PlatformRole @default(MEMBER)
+  permissions        String[]
+  isActive           Boolean      @default(true)
+  mustChangePassword Boolean      @default(true)
+  tokenVersion       Int          @default(0)
+  createdAt          DateTime     @default(now())
+  updatedAt          DateTime     @updatedAt
+
+  refreshTokens    RefreshToken[]
+  approvalRequests ApprovalRequest[]
+
+  @@map("platform_users")
+}

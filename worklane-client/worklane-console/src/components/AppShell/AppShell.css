@@ -1,0 +1,13 @@
+@reference '../../index.css';
+
+.wl-shell {
+  @apply flex h-screen bg-background;
+}
+
+.wl-shell__main {
+  @apply flex min-w-0 flex-1 flex-col;
+}
+
+.wl-shell__content {
+  @apply flex-1 overflow-y-auto p-8;
+}

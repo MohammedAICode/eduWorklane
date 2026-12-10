@@ -1,0 +1,49 @@
+@reference '../../index.css';
+
+.wl-owners {
+  @apply flex flex-col gap-6;
+}
+
+.wl-owners__header {
+  @apply flex items-center justify-between;
+}
+
+.wl-owners__title {
+  @apply text-2xl font-semibold;
+}
+
+.wl-owners__subtitle {
+  @apply text-sm text-muted;
+}
+
+.wl-owners__row {
+  @apply border-b border-border last:border-b-0;
+}
+
+.wl-owners__cell {
+  @apply px-5 py-3 text-sm align-middle;
+}
+
+.wl-owners__muted {
+  @apply text-muted;
+}
+
+.wl-owners__person {
+  @apply flex items-center gap-3;
+}
+
+.wl-owners__avatar {
+  @apply flex size-9 shrink-0 items-center justify-center rounded-full bg-logo-tile text-xs font-semibold text-logo-glyph;
+}
+
+.wl-owners__name {
+  @apply font-medium;
+}
+
+.wl-owners__super {
+  @apply rounded bg-primary-soft px-1.5 py-0.5 text-xs font-semibold text-foreground;
+}
+
+.wl-owners__actions {
+  @apply flex justify-end gap-1;
+}

@@ -1,0 +1,29 @@
+@reference '../../index.css';
+
+.wl-login {
+  @apply grid min-h-screen bg-surface lg:grid-cols-[1fr_1.15fr];
+}
+
+.wl-login__panel {
+  @apply flex flex-col px-6 py-6 sm:px-12 lg:px-16;
+}
+
+.wl-login__header {
+  @apply flex items-center justify-between;
+}
+
+.wl-login__body {
+  @apply mx-auto flex w-full max-w-sm flex-1 flex-col justify-center gap-8 py-12;
+}
+
+.wl-login__title {
+  @apply text-3xl font-semibold tracking-tight;
+}
+
+.wl-login__subtitle {
+  @apply mt-2 text-sm leading-relaxed text-muted;
+}
+
+.wl-login__form {
+  @apply flex flex-col gap-5;
+}

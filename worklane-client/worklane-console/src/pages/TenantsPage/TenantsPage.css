@@ -1,0 +1,61 @@
+@reference '../../index.css';
+
+.wl-tenants {
+  @apply flex flex-col gap-6;
+}
+
+.wl-tenants__header {
+  @apply flex items-center justify-between;
+}
+
+.wl-tenants__title {
+  @apply text-2xl font-semibold;
+}
+
+.wl-tenants__subtitle {
+  @apply text-sm text-muted;
+}
+
+.wl-tenants__toolbar {
+  @apply flex items-center justify-between gap-4;
+}
+
+.wl-tenants__search {
+  @apply flex h-9 w-[260px] items-center gap-2 rounded-lg border border-border bg-surface px-3 text-muted;
+}
+
+.wl-tenants__search input {
+  @apply w-full bg-transparent text-sm text-foreground outline-none;
+}
+
+.wl-tenants__row {
+  @apply border-b border-border last:border-b-0;
+}
+
+.wl-tenants__cell {
+  @apply px-5 py-3 text-sm align-middle;
+}
+
+.wl-tenants__tenant {
+  @apply flex items-center gap-3;
+}
+
+.wl-tenants__logo {
+  @apply flex size-9 shrink-0 items-center justify-center rounded-lg border border-border bg-background text-xs font-semibold text-muted;
+}
+
+.wl-tenants__name {
+  @apply font-medium;
+}
+
+.wl-tenants__sub {
+  @apply text-xs text-muted;
+}
+
+.wl-tenants__date {
+  @apply text-muted;
+}
+
+.wl-tenants__actions {
+  @apply flex justify-end gap-1;
+}

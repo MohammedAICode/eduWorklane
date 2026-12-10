@@ -1,0 +1,14 @@
+model RefreshToken {
+  id        String   @id @default(uuid())
+  userId    String
+  deviceId  String
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  user PlatformUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([deviceId])
+  @@map("refresh_tokens")
+}

@@ -1,0 +1,21 @@
+@reference '../../index.css';
+
+.wl-tenant-form {
+  @apply flex flex-col gap-6;
+}
+
+.wl-tenant-form__section {
+  @apply flex flex-col gap-4;
+}
+
+.wl-tenant-form__section + .wl-tenant-form__section {
+  @apply border-t border-border pt-6;
+}
+
+.wl-tenant-form__heading {
+  @apply text-sm font-semibold;
+}
+
+.wl-tenant-form__hint {
+  @apply text-sm text-muted;
+}

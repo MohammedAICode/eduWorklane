@@ -1,0 +1,41 @@
+@reference '../../index.css';
+
+.wl-drawer {
+  @apply fixed inset-0 z-40 flex justify-end;
+}
+
+.wl-drawer__scrim {
+  @apply absolute inset-0 bg-scrim;
+}
+
+.wl-drawer__panel {
+  @apply relative flex h-full w-full max-w-[480px] flex-col bg-surface shadow-2xl;
+}
+
+.wl-drawer__header {
+  @apply flex items-start justify-between border-b border-border px-6 py-5;
+}
+
+.wl-drawer__title {
+  @apply text-lg font-semibold;
+}
+
+.wl-drawer__subtitle {
+  @apply text-sm text-muted;
+}
+
+.wl-drawer__close {
+  @apply flex size-8 items-center justify-center rounded-lg text-muted transition-colors;
+}
+
+.wl-drawer__close:hover {
+  @apply bg-primary-soft text-foreground;
+}
+
+.wl-drawer__body {
+  @apply flex flex-1 flex-col gap-6 overflow-y-auto p-6;
+}
+
+.wl-drawer__footer {
+  @apply flex justify-end gap-2 border-t border-border px-6 py-4;
+}

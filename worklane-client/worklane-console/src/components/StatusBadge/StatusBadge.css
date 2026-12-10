@@ -1,0 +1,21 @@
+@reference '../../index.css';
+
+.wl-badge {
+  @apply inline-flex items-center gap-1.5 rounded-full py-0.5 pr-2.5 pl-2 text-xs font-medium;
+}
+
+.wl-badge__dot {
+  @apply size-1.5 rounded-full bg-current;
+}
+
+.wl-badge--success {
+  @apply bg-success-soft text-success;
+}
+
+.wl-badge--warning {
+  @apply bg-warning-soft text-warning;
+}
+
+.wl-badge--neutral {
+  @apply border border-border bg-background text-muted;
+}

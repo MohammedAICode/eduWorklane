@@ -1,0 +1,57 @@
+@reference '../../index.css';
+
+.wl-field {
+  @apply flex flex-col gap-1.5;
+}
+
+.wl-field__label {
+  @apply text-sm font-medium text-foreground;
+}
+
+.wl-field__control {
+  @apply relative flex items-center;
+}
+
+.wl-field__icon {
+  @apply pointer-events-none absolute left-3 text-muted;
+}
+
+.wl-field__input {
+  @apply w-full rounded-xl border border-border bg-background px-3 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted/70;
+}
+
+.wl-field__input:focus {
+  @apply border-primary ring-2 ring-primary/20;
+}
+
+.wl-field__input:disabled {
+  @apply cursor-not-allowed opacity-60;
+}
+
+.wl-field__toggle {
+  @apply absolute right-3 text-muted transition-colors;
+}
+
+.wl-field__toggle:hover {
+  @apply text-foreground;
+}
+
+.wl-field__input--icon {
+  @apply pl-10;
+}
+
+.wl-field__input--toggle {
+  @apply pr-10;
+}
+
+.wl-field__input--suffix {
+  @apply rounded-r-none;
+}
+
+.wl-field__suffix {
+  @apply flex h-full items-center rounded-r-xl border border-l-0 border-border bg-primary-soft px-3 text-sm text-muted;
+}
+
+.wl-field__hint {
+  @apply text-xs text-muted;
+}

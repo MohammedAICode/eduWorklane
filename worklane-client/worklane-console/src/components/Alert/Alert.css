@@ -1,0 +1,9 @@
+@reference '../../index.css';
+
+.wl-alert {
+  @apply flex items-start gap-2 rounded-lg bg-danger-soft px-3 py-2.5 text-sm text-danger;
+}
+
+.wl-alert__icon {
+  @apply mt-0.5 shrink-0;
+}

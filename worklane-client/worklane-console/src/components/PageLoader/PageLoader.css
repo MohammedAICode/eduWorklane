@@ -1,0 +1,9 @@
+@reference '../../index.css';
+
+.wl-page-loader {
+  @apply flex min-h-screen items-center justify-center text-primary;
+}
+
+.wl-page-loader__spinner {
+  @apply animate-spin text-3xl;
+}

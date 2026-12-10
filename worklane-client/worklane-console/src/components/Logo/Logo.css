@@ -1,0 +1,29 @@
+@reference '../../index.css';
+
+.wl-logo {
+  @apply inline-flex items-center gap-3;
+}
+
+.wl-logo__mark {
+  @apply inline-flex items-center justify-center bg-logo-tile text-logo-glyph;
+}
+
+.wl-logo__mark--sm {
+  @apply size-9 rounded-xl text-xl;
+}
+
+.wl-logo__mark--lg {
+  @apply size-14 rounded-2xl text-3xl;
+}
+
+.wl-logo__name {
+  @apply font-bold tracking-tight text-foreground lowercase;
+}
+
+.wl-logo__name--sm {
+  @apply text-xl;
+}
+
+.wl-logo__name--lg {
+  @apply text-3xl;
+}

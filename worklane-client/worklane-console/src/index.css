@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-primary: var(--wl-color-primary);
+  --color-primary-hover: var(--wl-color-primary-hover);
+  --color-primary-foreground: var(--wl-color-primary-foreground);
+  --color-primary-soft: var(--wl-color-primary-soft);
+  --color-background: var(--wl-color-background);
+  --color-surface: var(--wl-color-surface);
+  --color-border: var(--wl-color-border);
+  --color-foreground: var(--wl-color-foreground);
+  --color-muted: var(--wl-color-muted);
+  --color-danger: var(--wl-color-danger);
+  --color-danger-soft: var(--wl-color-danger-soft);
+  --color-success: var(--wl-color-success);
+  --color-success-soft: var(--wl-color-success-soft);
+  --color-warning: var(--wl-color-warning);
+  --color-warning-soft: var(--wl-color-warning-soft);
+  --color-scrim: var(--wl-color-scrim);
+  --color-logo-tile: var(--wl-color-logo-tile);
+  --color-logo-glyph: var(--wl-color-logo-glyph);
+  --color-panel: var(--wl-color-panel);
+  --color-panel-foreground: var(--wl-color-panel-foreground);
+  --color-panel-muted: var(--wl-color-panel-muted);
+  --color-panel-card: var(--wl-color-panel-card);
+  --color-panel-border: var(--wl-color-panel-border);
+  --color-panel-glow: var(--wl-color-panel-glow);
+  --font-sans: var(--wl-font-sans);
+  --text-xs: var(--wl-font-size-xs);
+  --text-sm: var(--wl-font-size-sm);
+  --text-base: var(--wl-font-size-base);
+  --text-lg: var(--wl-font-size-lg);
+  --text-xl: var(--wl-font-size-xl);
+  --text-2xl: var(--wl-font-size-2xl);
+  --text-3xl: var(--wl-font-size-3xl);
+}
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-base text-foreground antialiased;
+  }
+}

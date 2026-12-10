@@ -1,0 +1,8 @@
+import bcrypt from 'bcrypt';
+import { BCRYPT_ROUNDS } from './constants/auth.js';
+
+export const hashPassword = (password: string): Promise<string> =>
+  bcrypt.hash(password, BCRYPT_ROUNDS);
+
+export const verifyPassword = (password: string, hash: string): Promise<boolean> =>
+  bcrypt.compare(password, hash);

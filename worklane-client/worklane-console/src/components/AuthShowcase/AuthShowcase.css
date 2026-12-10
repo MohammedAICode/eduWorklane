@@ -1,0 +1,54 @@
+@reference '../../index.css';
+
+.wl-showcase {
+  @apply relative hidden flex-col items-center justify-center gap-12 overflow-hidden bg-panel p-12 text-panel-foreground lg:flex;
+}
+
+.wl-showcase__glow {
+  @apply absolute -top-32 -right-32 size-[28rem] rounded-full;
+  background: radial-gradient(circle at center, var(--wl-color-panel-glow), transparent 70%);
+}
+
+.wl-showcase__card {
+  @apply relative w-full max-w-md rounded-2xl border border-panel-border bg-panel-card p-7 shadow-2xl;
+}
+
+.wl-showcase__card-title {
+  @apply text-xl font-semibold;
+}
+
+.wl-showcase__card-text {
+  @apply mt-1 text-sm text-panel-muted;
+}
+
+.wl-showcase__list {
+  @apply mt-6 flex flex-col gap-4;
+}
+
+.wl-showcase__item {
+  @apply flex items-center gap-3;
+}
+
+.wl-showcase__icon {
+  @apply flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary text-xl text-primary-foreground;
+}
+
+.wl-showcase__item-title {
+  @apply block text-sm font-medium;
+}
+
+.wl-showcase__item-text {
+  @apply block text-xs text-panel-muted;
+}
+
+.wl-showcase__footer {
+  @apply relative max-w-md text-center;
+}
+
+.wl-showcase__title {
+  @apply text-2xl font-semibold tracking-tight;
+}
+
+.wl-showcase__text {
+  @apply mt-3 text-sm leading-relaxed text-panel-muted;
+}

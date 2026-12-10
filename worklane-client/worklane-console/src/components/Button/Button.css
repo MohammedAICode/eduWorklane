@@ -1,0 +1,41 @@
+@reference '../../index.css';
+
+.wl-button {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition-colors;
+}
+
+.wl-button--primary {
+  @apply w-full bg-primary text-primary-foreground;
+}
+
+.wl-button--primary:hover:not(:disabled) {
+  @apply bg-primary-hover;
+}
+
+.wl-button--ghost {
+  @apply border border-border bg-surface text-foreground;
+}
+
+.wl-button--ghost:hover:not(:disabled) {
+  @apply bg-primary-soft;
+}
+
+.wl-button:disabled {
+  @apply cursor-not-allowed opacity-60;
+}
+
+.wl-button__spinner {
+  @apply animate-spin;
+}
+
+.wl-button--danger {
+  @apply w-full bg-danger text-surface;
+}
+
+.wl-button--danger:hover:not(:disabled) {
+  @apply opacity-90;
+}
+
+.wl-button--compact {
+  @apply w-auto px-4 py-2.5;
+}

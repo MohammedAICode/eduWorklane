@@ -1,0 +1,29 @@
+@reference '../../index.css';
+
+.wl-dialog {
+  @apply fixed inset-0 z-50 flex items-center justify-center p-4;
+}
+
+.wl-dialog__scrim {
+  @apply absolute inset-0 bg-scrim;
+}
+
+.wl-dialog__panel {
+  @apply relative flex w-full max-w-md flex-col gap-3 rounded-2xl bg-surface p-6 shadow-2xl;
+}
+
+.wl-dialog__icon {
+  @apply flex size-10 items-center justify-center rounded-full bg-danger-soft text-danger;
+}
+
+.wl-dialog__title {
+  @apply text-lg font-semibold;
+}
+
+.wl-dialog__body {
+  @apply text-sm text-muted;
+}
+
+.wl-dialog__actions {
+  @apply mt-2 flex justify-end gap-2;
+}
